@@ -1,3 +1,5 @@
+> This example was made for an earlier version of Firedrill and is no longer maintained. Firedrill now tests web apps with AI users: see https://firedrill.run and https://docs.firedrill.run.
+
 # Support copilot workspace with CopilotKit, LangGraph and Next.js
 
 A support workspace pairs a LangGraph/OpenAI agent with CopilotKit chat. The copilot reads fictional cases/orders and can save a refund proposal. Only the operator's approval endpoint changes the order and refund ledger. The browser polls committed records, so chat output and actual financial state can be inspected separately.
